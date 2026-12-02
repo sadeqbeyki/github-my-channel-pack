@@ -1,0 +1,36 @@
+{
+  "name": "toolemi",
+  "display": {
+    "fa": "تولمی",
+    "en": "Toolemi"
+  },
+  "meaning": "Gilaki word for fog/mist (مه)",
+  "handles": {
+    "instagram": "@...",
+    "youtube": "@..."
+  },
+  "colors": {
+    "night": "#0B1020",
+    "navy": "#141A33",
+    "mist": "#2A3A4A",
+    "lightMist": "#A9BCC6",
+    "fog": "#E8EEF0",
+    "amber": "#F2B33D",
+    "oldAmber": "#C1884C",
+    "brick": "#B6402E",
+    "paper": "#E9DFC8",
+    "cream": "#F1EADB"
+  },
+  "fonts": {
+    "captions": "Shabnam Bold",
+    "titles": "Lalezar",
+    "notes": "SG Kara Light",
+    "latin": "Vazirmatn Bold"
+  },
+  "files": {
+    "wordmarkDark": "toolemi-wordmark-dark.png",
+    "wordmarkLight": "toolemi-wordmark-light.png",
+    "logo": "(from the image AI: logo.png)",
+    "avatar": "(avatar.png)"
+  }
+}

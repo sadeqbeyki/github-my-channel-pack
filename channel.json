@@ -1,9 +1,15 @@
 {
-  "name": "my-channel",
-  "version": "1.0.0",
+  "name": "toolemi",
+  "version": "2.0.0",
   "language": "fa",
-  "description": "Persian voice-only channel: white leather book mascot (skeleton skin), writing rules, first reel project",
+  "description": "Toolemi (تولمی): Persian voice-only channel on society, psychology, economics, philosophy, religion and politics. Style: toolemi (dark fog + amber line-art), brand folder, channel rules, finished project",
   "character": "character/",
-  "rules": ["rules/channel-rules-fa.md"],
-  "projects": ["projects/faceless-shorts-intro"]
+  "rules": [
+    "rules/channel-rules-fa.md"
+  ],
+  "projects": [
+    "projects/lie-detection-toolemi"
+  ],
+  "brand": "brand/",
+  "style": "toolemi"
 }
