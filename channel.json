@@ -1,15 +1,15 @@
 {
   "name": "toolemi",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "language": "fa",
-  "description": "Toolemi (تولمی): Persian voice-only channel on society, psychology, economics, philosophy, religion and politics. Style: toolemi (dark fog + amber line-art), brand folder, channel rules, finished project",
+  "description": "Toolemi (تولمی): Persian voice-only channel on society, psychology, economics, philosophy, religion and politics. Includes the channel-only style toolemi (dark fog + amber line-art, with the variety kit), brand folder, channel rules",
   "character": "character/",
   "rules": [
     "rules/channel-rules-fa.md"
   ],
-  "projects": [
-    "projects/lie-detection-toolemi"
-  ],
   "brand": "brand/",
-  "style": "toolemi"
+  "style": "toolemi",
+  "styles": [
+    "styles/toolemi"
+  ]
 }
